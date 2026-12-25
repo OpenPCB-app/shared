@@ -30,7 +30,7 @@
     "directory": "packages/kicad-import"
   },
   "dependencies": {
-    "@openpcb/kicad-parsers": "github:OpenPCB-app/shared#kicad-parsers-v0.1.3",
+    "@openpcb/kicad-parsers": "github:OpenPCB-app/shared#kicad-parsers-v0.1.4",
     "@openpcb/rendering-core": "github:OpenPCB-app/shared#rendering-core-v0.1.4"
   },
   "devDependencies": {
